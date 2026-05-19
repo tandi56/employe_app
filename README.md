@@ -1,16 +1,91 @@
-# employee_app
+# Employee App
 
-A new Flutter project.
+A Flutter employee management application using Bloc and Dio.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Splash Screen
+- Employee List
+- Add Employee
+- Form Validation
+- Duplicate NIK Validation
+- Success & Error Popup
+- REST API Integration
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies
+
+- Flutter
+- Bloc State Management
+- Dio HTTP Client
+
+---
+
+## Libraries Used
+
+```yaml
+flutter_bloc
+dio
+```
+
+---
+
+## API
+
+### GET Employee
+
+```text
+https://tiraapi-dev.tigaraksa.co.id/tes-programer-mobile/api/karyawan/all
+```
+
+### INSERT Employee
+
+```text
+https://tiraapi-dev.tigaraksa.co.id/tes-programer-mobile/api/karyawan/insert
+```
+
+---
+
+## Run Project
+
+```bash
+flutter pub get
+flutter run
+```
+
+---
+
+## Build APK
+
+```bash
+flutter build apk --release
+```
+
+APK location:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+---
+
+## Architecture
+
+```text
+UI
+↓
+Bloc
+↓
+Repository
+↓
+Dio/API
+```
+
+---
+
+## Author
+
+Tandi Sunjaya
