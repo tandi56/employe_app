@@ -10,9 +10,6 @@ A Flutter employee management application using Bloc and Dio.
 - Employee List
 - Add Employee
 - Form Validation
-- Duplicate NIK Validation
-- Success & Error Popup
-- REST API Integration
 
 ---
 
